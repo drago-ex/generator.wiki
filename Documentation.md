@@ -1,11 +1,13 @@
-## Configuration
+**Configuration**
+
+Registers in the configuration file.
 ```yaml
 extensions:
     console: Contributte\Console\DI\ConsoleExtension(%consoleMode%)
     generator: Drago\Generator\DI\GeneratorExtension(@dibi.connection)
 ```
 
-Settings for generating entities. All settings can be found in the class: **Drago\Generator\Options**
+Settings for generating entities. All settings can be found in the class: **[Drago\Generator\Options](https://github.com/drago-ex/generator/blob/master/src/Generator/Generator/Options.php)**
 ```yaml
 console:
     name: Symfony Console
@@ -18,7 +20,7 @@ generator:
     namespace: App\Model\Entity
 ```
 
-## CLI
+**CLI**
 ```php
 #!/usr/bin/env php
 <?php
@@ -33,7 +35,8 @@ exit(App\Bootstrap::boot()
     ->run());
 ```
 
-## Commands
+**Commands**
+
 Generate all tables.
 
 ```
