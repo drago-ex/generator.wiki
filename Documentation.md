@@ -3,7 +3,6 @@
 Registers in the configuration file.
 ```yaml
 extensions:
-    console: Contributte\Console\DI\ConsoleExtension(%consoleMode%)
     generator: Drago\Generator\DI\GeneratorExtension
 ```
 
