@@ -28,6 +28,7 @@ generate:entity table
 ```
 
 **Prepared package for generating entities**
+
 https://github.com/drago-ex/generator-cli
 
 **Documentation**
