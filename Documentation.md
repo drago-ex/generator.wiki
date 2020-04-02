@@ -9,8 +9,8 @@ extensions:
 Settings for generating entities. All settings can be found in the class: **[Drago\Generator\Options](https://github.com/drago-ex/generator/blob/master/src/Drago/Generator/Generator/Options.php)**
 ```yaml
 generator:
-    path: %appDir%/Model/Entity
-    namespace: App\Model\Entity
+    path: %appDir%/Entity
+    namespace: App\Entity
 ```
 
 **Commands**
