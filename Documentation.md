@@ -29,6 +29,8 @@ generate:entity table
 
 **Prepared package for generating entities**
 
+It also supports multiple generation of entities from different databases.
+
 - https://github.com/drago-ex/generator-cli
 
 **Documentation**
