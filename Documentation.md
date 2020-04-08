@@ -13,6 +13,10 @@ generator:
     namespace: App\Entity
 ```
 
+**Next, you need to set up the console**
+
+- https://github.com/contributte/console
+
 **Commands**
 
 Generate all tables.
@@ -32,6 +36,3 @@ generate:entity table
 Supports multiple generation of entities from different databases.
 
 - https://github.com/drago-ex/generator-cli
-
-**Documentation**
-- https://github.com/contributte/console
