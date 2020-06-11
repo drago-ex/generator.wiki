@@ -10,7 +10,16 @@ Settings for generating entities. All settings can be found in the class: **[Dra
 ```yaml
 generator:
     path: %appDir%/Entity
-    namespace: App\Entity
+    #suffix: Entity
+    extends: Drago\Database\Entity
+    namespace: Drago\Authorization\Entity
+    #property: true
+    #propertyVisibility: protected
+    #constant: true
+    #getter: false
+    #getterPrimaryNull: false
+    #setter: true
+    #lower: lower
 ```
 
 **Next, you need to set up the console**
