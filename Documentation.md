@@ -6,7 +6,7 @@ extensions:
     generator: Drago\Generator\DI\GeneratorExtension
 ```
 
-Settings for generating entities. All settings can be found in the class: **[Drago\Generator\Options](https://github.com/drago-ex/generator/blob/master/src/Drago/Generator/Generator/Options.php)**
+Settings for generating entities. All settings can be found in the class: **[Drago\Generator\Options](https://github.com/drago-ex/generator/blob/master/src/Drago/Generator/Options.php#L16)**
 ```yaml
 generator:
     path: %appDir%/Entity
