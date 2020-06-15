@@ -31,13 +31,13 @@ generator:
 Generate all tables.
 
 ```
-generate:entity
+make:entity
 ```
 
 Generate a specific table.
 
 ```
-generate:entity table
+make:entity table
 ```
 
 **Prepared package for generating entities**
