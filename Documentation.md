@@ -12,7 +12,7 @@ generator:
     path: %appDir%/Entity
     #suffix: Entity
     extends: Drago\Database\Entity
-    namespace: Drago\Authorization\Entity
+    namespace: App\Entity
     #property: true
     #propertyVisibility: protected
     #constant: true
