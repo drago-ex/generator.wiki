@@ -19,7 +19,7 @@ generator:
     #getter: false
     #getterPrimaryNull: false
     #setter: false
-    #lower: true
+    #lower: true # You will only enable this setting if you have large column names, typical of Oralce.
 ```
 
 **Next, you need to set up the console**
