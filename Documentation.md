@@ -13,12 +13,12 @@ generator:
     #suffix: Entity
     extends: Drago\Database\Entity
     namespace: App\Entity
-    #property: true
+    property: false
     #propertyVisibility: protected
-    #constant: true
+    constant: false
     #getter: false
     #getterPrimaryNull: false
-    #setter: true
+    #setter: false
     #lower: true
 ```
 
