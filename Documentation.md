@@ -19,7 +19,7 @@ generator:
     #getter: false
     #getterPrimaryNull: false
     #setter: true
-    #lower: lower
+    #lower: true
 ```
 
 **Next, you need to set up the console**
