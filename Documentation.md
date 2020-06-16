@@ -42,6 +42,6 @@ make:entity table
 
 **Prepared package for generator**
 
-Add a composer.json dependency on the generator and set it up.
+Add a dependency on the generator to composer.json and set it according to the documentation.
 
 - https://github.com/drago-ex/generator-cli
