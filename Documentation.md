@@ -40,8 +40,6 @@ Generate a specific table.
 make:entity table
 ```
 
-**Prepared package for generating entities**
-
-Supports multiple generation of entities from different databases.
+**Prepared package for generator**
 
 - https://github.com/drago-ex/generator-cli
