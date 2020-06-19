@@ -1,3 +1,7 @@
+**Generating entities from tables.**
+
+Generation takes place via the console.
+
 **Configuration**
 
 Registers in the configuration file.
