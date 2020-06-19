@@ -14,7 +14,7 @@ generator:
     extends: Drago\Database\Entity
     #namespace: App\Entity
     property: false
-    #propertyVisibility: protected
+    #propertyVisibility: public
     constant: false
     #getter: false
     #getterPrimaryNull: false
