@@ -1,49 +1,41 @@
-**Generating entities from tables.**
+**Drago Generator**
 
-Registers in the configuration file.
-```yaml
+You can generate entities or form data classes.
+
+**Extension registration**
+```neon
 extensions:
-    generator: Drago\Generator\DI\GeneratorExtension
+	generator: Drago\Generator\DI\GeneratorExtension
 ```
 
-Settings for generating entities. All settings can be found in the class: **[Drago\Generator\Options](https://github.com/drago-ex/generator/blob/master/src/Drago/Generator/Options.php#L16)**
-```yaml
+**Generator settings**
+```neon
 generator:
-    path: %appDir%/Entity
-    #suffix: Entity
-    extends: Drago\Database\Entity
-    #namespace: App\Entity
-    property: false
-    #propertyVisibility: public
-    constant: false
-    #getter: false
-    #getterPrimaryNull: false
-    #setter: false
+	# base
+	constant: true
+	lower: false # You will only enable this setting if you have large column names, typical of Oralce.
 
-    #You will only enable this setting if you have large column names, typical of Oralce.
-    #lower: true
+	# generator entity
+	path: %appDir%/entity
+	suffix: Entity
+	extends: Drago\Database\Entity
+	namespace: App\Entity
+	attributeColumn: true
+
+	# generator form data
+	pathFormData: %appDir%/data
+	suffixFormData: Data
+	extendsFormData: Drago\Utils\ExtraArrayHash
+	namespaceFormData: App\Data
 ```
 
-**Next, you need to set up the console**
-
+Console package configuration is required:
 - https://github.com/contributte/console
 
-**Commands**
+**Console commands**
 
-Generate all tables.
-
-```
-make:entity
-```
-
-Generate a specific table.
-
-```
-make:entity table
-```
+- All Entity **```make:entity```** or specific table **```make:entity table```**
+- All Form data **```make:formData```** or specific table **```make:formData table```**
 
 **Prepared package for generator**
-
-Add a dependency on the generator to composer.json and set it according to the documentation.
-
 - https://github.com/drago-ex/generator-cli
